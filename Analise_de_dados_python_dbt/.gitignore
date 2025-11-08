@@ -1,0 +1,52 @@
+# =======================================================
+# Arquivos e Pastas Gerados pelo Sistema (SO)
+# =======================================================
+.DS_Store          # Mac OS
+Thumbs.db          # Windows
+
+# =======================================================
+# Python e Ambientes Virtuais
+# =======================================================
+# Ambientes virtuais (padrões comuns)
+.venv/
+env/
+venv/
+__pycache__/
+*.pyc
+
+# Pacotes gerados
+dist/
+build/
+*.egg-info/
+
+# Logs e Dados Temporários
+.ipynb_checkpoints/ # Pontos de verificação do Jupyter
+.pytest_cache/
+
+# =======================================================
+# Dados (Pasta 'data/')
+# =======================================================
+# É CRUCIAL IGNORAR DADOS GRANDES E BRUTOS PARA NÃO LOTAR O REPO
+# Se o arquivo for pequeno e vital para o exemplo, você pode remover esta linha.
+# Mas, por padrão, NUNCA suba dados sensíveis.
+#data/01_raw/
+
+# =======================================================
+# dbt e Arquivos de Configuração Sensíveis
+# =======================================================
+# Arquivos de credenciais (NÃO DEVEM SER COMPARTILHADOS)
+# Este arquivo contém as senhas de acesso ao seu banco de dados
+profiles.yml
+
+# Pasta de saída (artifacts, logs, compilados) gerada pelo dbt
+dbt_project/target/
+dbt_project/logs/
+dbt_project/.dbt/
+
+# =======================================================
+# VS Code
+# =======================================================
+.vscode/        # Geralmente ignora-se esta pasta
+# Se houver settings personalizadas que você QUEIRA compartilhar, 
+# você pode remover esta linha, mas ignore 'settings.json' localmente:
+# .vscode/settings.json
