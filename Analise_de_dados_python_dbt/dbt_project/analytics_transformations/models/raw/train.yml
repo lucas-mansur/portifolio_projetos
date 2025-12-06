@@ -1,0 +1,10 @@
+sources:
+  - name: raw # <--- ESTE DEVE SER O NOME USADO NA MACRO: {{ source('raw', 'train') }}
+    schema: dbt_dev # (Ex: 'raw_data', 'public', ou o nome do seu esquema PostgreSQL)
+    tables:
+      - name: train # <--- ESTE DEVE SER O NOME DA TABELA: {{ source('raw', 'train') }}
+        # (Seus testes devem estar aqui)
+        columns:
+          - name: ID
+            tests:
+              - not_null
